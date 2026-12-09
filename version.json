@@ -1,5 +1,5 @@
 {
-    "version":  "5.7.10",
+    "version":  "5.7.11",
     "download_url":  "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
-    "changelog":  "Shared account cache fixes: hand-added known logins now fill in level/rank/region, and the auto-fill write-back no longer fails on real data."
+    "changelog":  "Shared cache now syncs existing rosters: launching Vortex uploads your checked accounts and fills any the cache already knows, and Import inherits data from other PCs without a re-check."
 }
