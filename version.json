@@ -1,5 +1,5 @@
 {
-    "version":  "5.7.8",
+    "version":  "5.7.9",
     "download_url":  "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
-    "changelog":  "Ranked-ready export, clear all accounts in a profile, and Check Accounts removes friends (toggle in Settings, on by default)."
+    "changelog":  "Shared account cache: checked accounts sync across all installs and known logins auto-fill without a re-check (toggle in Settings, on by default; passwords never leave your PC)."
 }
