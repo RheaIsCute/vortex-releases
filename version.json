@@ -1,5 +1,5 @@
 {
-    "version":  "5.7.11",
+    "version":  "5.7.12",
     "download_url":  "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
-    "changelog":  "Shared cache now syncs existing rosters: launching Vortex uploads your checked accounts and fills any the cache already knows, and Import inherits data from other PCs without a re-check."
+    "changelog":  "Shared cache now uploads checked accounts from every profile on launch, so your whole library syncs across PCs - not just the open profile."
 }
