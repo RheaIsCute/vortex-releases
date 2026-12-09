@@ -1,5 +1,5 @@
 {
-  "version": "5.7.7",
-  "download_url": "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
-  "changelog": "Vortex v5.7.7: updates work again (moved to a public download channel); installing now removes old Vortex copies left in other folders. Includes everything from 5.7.6: Recheck keeps the account signed in, account profiles, Friend Cleaner, Export Logins."
+    "version":  "5.7.8",
+    "download_url":  "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
+    "changelog":  "Ranked-ready export, clear all accounts in a profile, and Check Accounts removes friends (toggle in Settings, on by default)."
 }
