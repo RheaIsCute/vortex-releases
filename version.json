@@ -1,5 +1,5 @@
 {
-    "version":  "5.7.9",
+    "version":  "5.7.10",
     "download_url":  "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
-    "changelog":  "Shared account cache: checked accounts sync across all installs and known logins auto-fill without a re-check (toggle in Settings, on by default; passwords never leave your PC)."
+    "changelog":  "Shared account cache fixes: hand-added known logins now fill in level/rank/region, and the auto-fill write-back no longer fails on real data."
 }
