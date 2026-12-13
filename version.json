@@ -1,5 +1,5 @@
 {
-    "version":  "5.7.12",
+    "version":  "5.7.13",
     "download_url":  "https://github.com/RheaIsCute/vortex-releases/releases/latest/download/VortexSetup.exe",
-    "changelog":  "Shared cache now uploads checked accounts from every profile on launch, so your whole library syncs across PCs - not just the open profile."
+    "changelog":  "Added copy and reveal credential controls to the Banned Accounts tab (copy single login, username/password individually, or copy all)."
 }
